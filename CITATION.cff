@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "For fixed integers k >= 3 and Delta >= 1 and reals lambda > 0 and epsilon > 0, let G G^(k)(n, p(n)) be the binomial random k-uniform hypergraph on n vertices with p(n) >= min(1, n^(-1/lambda + epsilon)), and assign each hyperedge an independent uniform random label U_e in [0, 1], inducing uniform Q-colourings chi_Q(e) = ceil(Q U_e) for every Q >= 1. We prove that asymptotically almost surely, simultaneously for every n-vertex k-uniform hypergraph H with maximum vertex degree Delta(H) <= Delta and 1-density m_1(H) = max_F <= H, v(F) >= 2 e(F)/(v(F) - 1) <= lambda and every integer Q >= 32 Delta 11^(2k) * max(1, e(H)), the randomly coloured hypergraph (G, chi_Q) contains a rainbow spanning copy of H. In particular, G^(k)(n, p(n)) is spanning universal for this family. As consequences, we determine the optimal spanning and rainbow spanning universality thresholds up to n^(o(1)) for six natural hypergraph classes: bounded-degree k-graphs (pinning the exact rational maximum 1-density lambda_max(k, Delta) and improving the n^(-1/Delta) exponent of Parczyk and Person to n^(-1/lambda_max(k, Delta)) n^(-k/Delta)), d-degenerate bounded-degree k-graphs (sharp threshold n^(-1/d + o(1)) for Delta >= k d and an exact exceedance dichotomy for d < Delta < k d), k-partite k-graphs, linear k-graphs (with a Steiner system S(2, k, (k-1)Delta + 1) equality criterion), high-Berge-girth k-graphs, and incidence-planar / k-uniform 2-sphere hypergraphs (n^(-(k-2)/2 + o(1))). All proofs build on a general polylogarithmic hypergraph cover-probability inequality free of density-loss parameters, a rainbow layered-gadget pre-embedding, and the Lu-Szekely Local Lemma on random injections."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25365181"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25365181"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "random hypergraphs"
+  - "spanning universality"
+  - "rainbow hypergraphs"
+  - "1-density"
+  - "hypergraph containers"
+  - "Lovasz Local Lemma"
+references:
+  - type: article
+    title: "Spanning structures and universality in sparse hypergraphs"
+    authors:
+      - given-names: "Olaf"
+        family-names: "Parczyk"
+      - given-names: "Yury"
+        family-names: "Person"
+    year: 2015
+    identifiers:
+      - type: other
+        value: "arXiv:1504.02243"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/1504.02243"

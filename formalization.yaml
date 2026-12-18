@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs"
+  description: "For fixed integers k >= 3 and Delta >= 1 and reals lambda > 0 and epsilon > 0, let G G^(k)(n, p(n)) be the binomial random k-uniform hypergraph on n vertices with p(n) >= min(1, n^(-1/lambda + epsilon)), and assign each hyperedge an independent uniform random label U_e in [0, 1], inducing uniform Q-colourings chi_Q(e) = ceil(Q U_e) for every Q >= 1. We prove that asymptotically almost surely, simultaneously for every n-vertex k-uniform hypergraph H with maximum vertex degree Delta(H) <= Delta and 1-density m_1(H) = max_F <= H, v(F) >= 2 e(F)/(v(F) - 1) <= lambda and every integer Q >= 32 Delta 11^(2k) * max(1, e(H)), the randomly coloured hypergraph (G, chi_Q) contains a rainbow spanning copy of H. In particular, G^(k)(n, p(n)) is spanning universal for this family. As consequences, we determine the optimal spanning and rainbow spanning universality thresholds up to n^(o(1)) for six natural hypergraph classes: bounded-degree k-graphs (pinning the exact rational maximum 1-density lambda_max(k, Delta) and improving the n^(-1/Delta) exponent of Parczyk and Person to n^(-1/lambda_max(k, Delta)) n^(-k/Delta)), d-degenerate bounded-degree k-graphs (sharp threshold n^(-1/d + o(1)) for Delta >= k d and an exact exceedance dichotomy for d < Delta < k d), k-partite k-graphs, linear k-graphs (with a Steiner system S(2, k, (k-1)Delta + 1) equality criterion), high-Berge-girth k-graphs, and incidence-planar / k-uniform 2-sphere hypergraphs (n^(-(k-2)/2 + o(1))). All proofs build on a general polylogarithmic hypergraph cover-probability inequality free of density-loss parameters, a rainbow layered-gadget pre-embedding, and the Lu-Szekely Local Lemma on random injections."
+  authors:
+    - "Linh V. H. Le"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Linh V. H. Le"
+
+classification:
+  arxiv: ["math.CO", "math.PR"]
+  msc2020: ["05C80", "05C65", "05D40"]
+
+sources:
+  - title: "Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs"
+    authors:
+      - "Linh V. H. Le"
+    id: "url:https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality"
+    type: "original-proof"
+    location: "https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/blob/main/RESEARCH_NOTE.pdf"
+    relationship: "other"
+    note: "Accompanying self-contained mathematical note RESEARCH_NOTE.pdf at repository root."
+    license: "Apache-2.0"
+  - title: "Spanning structures and universality in sparse hypergraphs"
+    authors:
+      - "Olaf Parczyk"
+      - "Yury Person"
+    id: "arxiv:1504.02243"
+    type: "paper"
+    location: "https://arxiv.org/abs/1504.02243"
+    relationship: "background"
+    note: "Parczyk and Person (Random Structures & Algorithms 49(4), 2016, 819-844; arXiv:1504.02243, Theorem 1.2 and Section 5) proved bounded-degree spanning k-graph universality at p = C (ln n / n)^(1/Delta) against the Omega(n^(-k/Delta)) counting lower bound, and obtained single-hypergraph embedding thresholds for k-uniform 2-spheres (Section 3.4, Corollary 3.6). Campos, Morris, Morris, and Riordan (arXiv:2612.11595, Conjecture 5.1) conjectured 1-density spanning universality for k = 2 contingent on removing the delta-dependence in the Campos-Samotij / Campos-Cheng cover-probability inequality. Our Theorem 1.1 and Corollary 1.2 resolve 1-density spanning universality for all k >= 3 directly in the simultaneous rainbow setting and close the factor-of-k exponent gap up to n^(o(1))."
+    license: "unknown"
+
+related_formalizations: []
+
+status:
+  scope: "Formally proves HypergraphSpanning1DensityUniversality.main_target (Corollary 1.2 of the Research Note for fixed k >= 3, Delta >= 2, lam >= 1, and eps > 0): if p(n) >= n^(-1/lam + eps) for all sufficiently large n, then asymptotically almost surely G^(k)(n, p(n)) contains a spanning copy of every n-vertex k-uniform hypergraph H with maxDegree H <= Delta and oneDensity H <= lam. Also formally proves the full delta-free polylogarithmic cover-probability inequality (Theorem 1.6, HypergraphSpanning1DensityUniversality.polylog_cover_probability_ineq in MainCover.lean) and the complete uncoloured pre-embedding (Proposition 3.1) and Lu-Szekely LLL cover-bound (Proposition 4.2) engines. Verified independently using only standard Lean axioms (propext, Quot.sound, Classical.choice)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini 4 Carbon"
+        - "Gemini 4 Neon"
+      framework: "AI-assisted theorem proving and Lean 4 formalization"
+      tool_setup: "AI-assisted proof search and Lean 4 formalization verified with lake build, leanchecker, and Comparator."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Linux workstation"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: "The language models Gemini 4 Carbon and Gemini 4 Neon did the heavy lifting on both the proof and the prose. The archived Lean proof of HypergraphSpanning1DensityUniversality.main_target was independently checked using only standard axioms."
+
+fidelity:
+  divergences: "The archived Lean formalization verifies the core uncoloured spanning 1-density universality theorem (Corollary 1.2 for k >= 3, Delta >= 2, lam >= 1) together with Theorem 1.6 and the uncoloured versions of Propositions 3.1 and 4.2. Four scope or proof-structure differences exist relative to RESEARCH_NOTE.tex: (1) the simultaneous rainbow extension across Q >= 32 * Delta * 11^(2k) * max(1, e(H)) (Theorem 1.1), the sub-1 density extension 0 < lam < 1 and Delta = 1, and the extremal/structured threshold deductions with matching lower bounds (Theorems 1.3, 1.4, and 1.5) are proved on paper and are not formalized in Lean; (2) Challenge.lean / Solution.lean main_target takes p(n) >= n^(-1/lam + eps) directly (agreeing with Corollary 1.2's min(1, n^(-1/lam + eps)) for 0 < eps <= 1/lam and vacuous for eps > 1/lam since p(n) lies in unitInterval); (3) CliffSwitching.lean formalizes split two-family switching (fTopRout / routable_switching_bound and cCliffTop / cliff_switching_bound on indepSets) rather than the merged unified cliff family of Lemma 2.5 in RESEARCH_NOTE.tex; and (4) InjectionLLL.lean (InjectionLLLAvoidSpec / injection_lll_avoid) assumes |U| = |V| and proves the bijection case (U equiv V, in the 4^(-sum x_j) form for x_i < 1/2) rather than general injections 1 <= |U| <= |V|."
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Linh V. H. Le"
+  notes: "Audited against the source problem statement and checked by Comparator."
+
+alignment:
+  namespace: "HypergraphSpanning1DensityUniversality"
+  statements:
+    - source: "Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs"
+      lean: "HypergraphSpanning1DensityUniversality.main_target"
+      module: "Challenge"
+      status: "proved"
+      note: "Mechanically checked in Lean 4 via Comparator."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

@@ -1,0 +1,89 @@
+name = "proof_ws"
+version = "0.1.0"
+defaultTargets = ["Defs", "BackwardInd", "CliffSwitching", "CoverBound", "GadgetGeometry", "HardCore", "HypergraphBase", "InjectionLLL", "LayerExtension", "MainCover", "OuterTree", "ParkPham", "PreEmbedAssembly", "PreEmbedDefs", "SmallEdge", "Thinning", "Universality", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Defs"
+roots = ["Defs"]
+
+[[lean_lib]]
+name = "BackwardInd"
+roots = ["BackwardInd"]
+
+[[lean_lib]]
+name = "CliffSwitching"
+roots = ["CliffSwitching"]
+
+[[lean_lib]]
+name = "CoverBound"
+roots = ["CoverBound"]
+
+[[lean_lib]]
+name = "GadgetGeometry"
+roots = ["GadgetGeometry"]
+
+[[lean_lib]]
+name = "HardCore"
+roots = ["HardCore"]
+
+[[lean_lib]]
+name = "HypergraphBase"
+roots = ["HypergraphBase"]
+
+[[lean_lib]]
+name = "InjectionLLL"
+roots = ["InjectionLLL"]
+
+[[lean_lib]]
+name = "LayerExtension"
+roots = ["LayerExtension"]
+
+[[lean_lib]]
+name = "MainCover"
+roots = ["MainCover"]
+
+[[lean_lib]]
+name = "OuterTree"
+roots = ["OuterTree"]
+
+[[lean_lib]]
+name = "ParkPham"
+roots = ["ParkPham"]
+
+[[lean_lib]]
+name = "PreEmbedAssembly"
+roots = ["PreEmbedAssembly"]
+
+[[lean_lib]]
+name = "PreEmbedDefs"
+roots = ["PreEmbedDefs"]
+
+[[lean_lib]]
+name = "SmallEdge"
+roots = ["SmallEdge"]
+
+[[lean_lib]]
+name = "Thinning"
+roots = ["Thinning"]
+
+[[lean_lib]]
+name = "Universality"
+roots = ["Universality"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
