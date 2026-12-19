@@ -1,14 +1,11 @@
 \documentclass[11pt]{article}
 
-\usepackage[utf8]{inputenc}
+\usepackage[margin=0.85in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage[margin=0.9in]{geometry}
-\usepackage{microtype}
-\usepackage{amsmath,amssymb,mathtools}
-\usepackage{booktabs,array}
+\usepackage{lmodern,microtype,amsmath,amssymb,mathtools,booktabs,array,xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning}
-\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=green!40!black,urlcolor=blue!45!black,bookmarksnumbered=true,pdftitle={Spanning 1-Density and Rainbow Universality in Random k-Uniform Hypergraphs}]{hyperref}
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
@@ -59,7 +56,7 @@ Incidence-planar / $2$-spheres & $n^{-(k - 2)/2 + o(1)}$ & Upgrades Parczyk--Per
 
 \smallskip
 \textbf{Prior Barriers.}
-For bounded-degree $k$-graphs ($k \ge 3$), Parczyk and Person (\emph{Random Struct.\ Alg.}, 2016) achieved spanning universality at $p = C(\ln n / n)^{1/\Delta}$, leaving a factor-of-$k$ exponent gap against the counting lower bound $\Omega(n^{-k/\Delta})$. For $k = 2$, Campos, Morris, Morris, and Riordan (\texttt{arXiv:2612.11595}) reached the $2$-density threshold and reduced the $1$-density threshold (Conjecture~5.1) to eliminating the $\delta$-dependence in the Campos--Samotij / Campos--Cheng cover-probability inequality. Three structural obstacles block shortcuts in the $k \ge 3$ spanning regime: (i) un-pre-embedded one-round cover bounds fail on $F^*$-factors because all copies of $F^*$ containing a single vertex $x_0$ have cover weight $O_{F^*}(n^{v^* - 1} q^{e^*})$ for any $q \le p = n^{-1/\lambda + \varepsilon}$, capping Theorem~1.6's lower bound $\frac{2p}{3q}\tau_q(\cF_H)$ at $O_{F^*}(n^{\varepsilon e^*}) \ll n$ for $\varepsilon < 1/e^*$; (ii) forward partial-component finishing fails at $p = n^{-1/\lambda + \varepsilon}$ (for instance, leaving one vertex of a $K_4^{(3)}$-component for a second round requires $3$ incident edges and yields at most $n p^3 = n^{-5/4 + 3\varepsilon} \to 0$ expected completions); and (iii) in the $\delta$-dependent cover-probability inequalities of Campos--Cheng and CMMR, matching the normalized cover-weight parameter $4\delta q N \le \tau_q$ on $N = \binom{n}{k} = \Theta(n^k)$ with $\tau_q = \Omega(n^{1 - \varepsilon/9})$ and $q = n^{-2\varepsilon/3} p = \Theta(n^{-1/\lambda + \varepsilon/3})$ forces $1/\delta = \Theta(n^{k - 1 - 1/\lambda + 4\varepsilon/9})$, so the required ratio $p/q \gtrsim \delta^{-1}\ln(1/\delta)(\ln N)(\ln r)$ polynomially exceeds $p/q = n^{2\varepsilon/3}$ whenever $\lambda > 1/(k - 1)$ and $\varepsilon$ is small.
+For bounded-degree $k$-graphs ($k \ge 3$), Parczyk and Person (\emph{Random Struct.\ Alg.}, 2016) achieved spanning universality at $p = C(\ln n / n)^{1/\Delta}$, leaving a factor-of-$k$ exponent gap against the counting lower bound $\Omega(n^{-k/\Delta})$. For $k = 2$, Campos, Morris, Morris, and Riordan (\href{https://arxiv.org/abs/2612.11595}{arXiv:2612.11595}) reached the $2$-density threshold and reduced the $1$-density threshold (Conjecture~5.1) to eliminating the $\delta$-dependence in the Campos--Samotij / Campos--Cheng cover-probability inequality. Three structural obstacles block shortcuts in the $k \ge 3$ spanning regime: (i) un-pre-embedded one-round cover bounds fail on $F^*$-factors because all copies of $F^*$ containing a single vertex $x_0$ have cover weight $O_{F^*}(n^{v^* - 1} q^{e^*})$ for any $q \le p = n^{-1/\lambda + \varepsilon}$, capping Theorem~1.6's lower bound $\frac{2p}{3q}\tau_q(\cF_H)$ at $O_{F^*}(n^{\varepsilon e^*}) \ll n$ for $\varepsilon < 1/e^*$; (ii) forward partial-component finishing fails at $p = n^{-1/\lambda + \varepsilon}$ (for instance, leaving one vertex of a $K_4^{(3)}$-component for a second round requires $3$ incident edges and yields at most $n p^3 = n^{-5/4 + 3\varepsilon} \to 0$ expected completions); and (iii) in the $\delta$-dependent cover-probability inequalities of Campos--Cheng and CMMR, with $\varepsilon' = \varepsilon_0 / 10$, $p_1 = \Theta(n^{-1/\lambda + 10\varepsilon'})$, and $q = n^{-6\varepsilon'} p_1 = \Theta(n^{-1/\lambda + 4\varepsilon'})$, matching the normalized cover-weight parameter $4\delta q N \le \frac{2}{k} n^{1 - \varepsilon'}$ on $N = \binom{n}{k} = \Theta(n^k)$ forces $1/\delta = \Omega(n^{k - 1 - 1/\lambda + 5\varepsilon'})$, so the required ratio $p_1/q \gtrsim \delta^{-1}\ln(1/\delta)(\ln N)(\ln r)$ polynomially exceeds $p_1/q = n^{6\varepsilon'}$ whenever $\lambda > 1/(k - 1)$ and $\varepsilon'$ is small.
 
 \newpage
 
