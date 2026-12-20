@@ -4,6 +4,7 @@
 - **Repository:** <https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality>
 - **Source problem:** arXiv:1504.02243
 - **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25365181>
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-19-000298](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
@@ -972,7 +973,7 @@ Finally, for any admissible $n \ge 30 k$ ($L \ge 10$) with $\frac{k - 2}{\gcd(k 
 
 ## Verification and Acknowledgments
 
-The language models Gemini 4 Carbon and Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the main result is archived at <https://doi.org/10.5281/zenodo.25365181>.
+The language models Gemini 4 Carbon and Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the main result is archived at <https://doi.org/10.5281/zenodo.25365181>. The formalization is independently verified and registered in the Palomar Registry (`PALOMAR-2026-12-19-000298`, <https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1>).
 
 ## References
 

@@ -1,11 +1,12 @@
 # Simultaneous Rainbow and Uncoloured Spanning 1-Density Universality in Random k-Uniform Hypergraphs
 
-[![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/actions/workflows/palomar-preflight.yml)
+[![Palomar Verified (PALOMAR-2026-12-19-000298)](https://img.shields.io/badge/Palomar-Verified-2ea44f)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1) [![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality/actions/workflows/palomar-preflight.yml)
 
 **Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806))  
+**Palomar Registry (Lean-verified):** [PALOMAR-2026-12-19-000298](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1)  
 **Zenodo Archive (Concept DOI):** [https://doi.org/10.5281/zenodo.25365181](https://doi.org/10.5281/zenodo.25365181)  
 **Source Problem:** [arXiv:1504.02243](https://arxiv.org/abs/1504.02243)  
-**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md)
+**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md) · [Palomar Registry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1)
 
 ## Quick Idea (Overview)
 
@@ -60,6 +61,7 @@ See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module 
 
 | check | result |
 |---|---|
+| Palomar Registry | VERIFIED — independently re-checked and registered as [`PALOMAR-2026-12-19-000298`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1). |
 | Lean kernel & Comparator | PASS — verified with `lake build`, `leanchecker`, and `lake comparator --paranoid` (`0` `sorry` in proof modules; axioms: `propext`, `Quot.sound`, `Classical.choice`). |
 | Static anti-cheating scan | PASS (`files=19 violations=0`) — comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, and metaprogramming (`Challenge.lean` target stubs exempt from `sorry` only). |
 | Frozen specification digests | `Challenge.lean` `73a32a864ddcbbae…`, `Defs.lean` `42a4323df7563465…` (full SHA-256 in [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md)). |
