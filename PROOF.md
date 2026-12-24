@@ -10,7 +10,7 @@
 ---
 ## Abstract
 
-For fixed integers $k \ge 3$ and $\Delta \ge 1$ and reals $\lambda > 0$ and $\varepsilon > 0$, let $G \sim G^{(k)}(n, p(n))$ be the binomial random $k$-uniform hypergraph with $p(n) \ge \min(1, n^{-1/\lambda + \varepsilon})$, endowed with independent uniform edge labels $U_e \in [0, 1]$ inducing uniform $Q$-colourings $\chi_Q(e) = \lceil Q U_e \rceil$. We prove that asymptotically almost surely, simultaneously for every $n$-vertex $k$-graph $H$ with maximum degree $\Delta(H) \le \Delta$ and $1$-density $m_1(H) \le \lambda$ and every integer $Q \ge 32 \Delta 11^{2k} \max(1, e(H))$, $(G, \chi_Q)$ contains a rainbow spanning copy of $H$; in particular, $G$ is spanning universal. Consequently, we determine optimal spanning and rainbow spanning universality thresholds up to $n^{o(1)}$ for bounded-degree (improving the $n^{-1/\Delta}$ exponent of Parczyk and Person to $n^{-1/\lambda_{\max}(k, \Delta)} \sim n^{-k/\Delta}$), $d$-degenerate, $k$-partite, linear, high-Berge-girth, and incidence-planar $k$-graphs. The proof combines a $\delta$-free polylogarithmic cover-probability inequality, rainbow layered-gadget pre-embedding, and the Lu--Sz\'ekely Local Lemma on random injections.
+For fixed integers $k \ge 3$, $\Delta \ge 1$ and reals $\lambda, \varepsilon > 0$, let $G \sim G^{(k)}(n, p(n))$ with $p(n) \ge \min(1, n^{-1/\lambda + \varepsilon})$, carrying independent labels $U_e \in [0, 1]$ inducing uniform $Q$-colourings $\chi_Q(e) = \lceil Q U_e \rceil$. We prove that a.a.s., simultaneously for every $n$-vertex $k$-graph $H$ with $\Delta(H) \le \Delta$ and $m_1(H) \le \lambda$ and every $Q \ge 32 \Delta 11^{2k} \max(1, e(H))$, $(G, \chi_Q)$ contains a rainbow spanning copy of $H$; in particular, $G$ is spanning universal. This determines optimal spanning and rainbow thresholds up to $n^{o(1)}$ for bounded-degree (exponent $1/\lambda_{\max}(k, \Delta)$ beating Parczyk--Person's $1/\Delta$ by at least $k - 1$, with $1/\lambda_{\max}(k, \Delta) \sim k/\Delta$ as $\Delta \to \infty$ for fixed $k$), $d$-degenerate, $k$-partite, linear, high-Berge-girth (upper bound for $\Delta \ge 2$ and girth $g_0(\varepsilon)$ growing as $\varepsilon \to 0$), and incidence-planar $k$-graphs (lower bounds for $\Delta \ge 6$; for $k$-uniform $2$-spheres, $\Delta \ge 7$ and $\frac{k - 2}{\gcd(k - 2, 2)} \mid (n - 2)$). The proof combines a $\delta$-free polylogarithmic cover-probability inequality, rainbow layered-gadget pre-embedding, and the Lu--Sz\'ekely Local Lemma on random injections.
 
 \setcounter{tocdepth}{1}
 
@@ -55,6 +55,10 @@ Adjoin independent labels $\mathbf{U} \sim \Unif([0, 1])^{\binom{[n]}{k}}$ to $G
 
 \begin{remark*}[Scope of the archived Lean verification]
 The archived Lean formalization referenced at the end of the paper verifies Corollary~(cor:uncoloured-master) for $k \ge 3$, $\Delta \ge 2$, $\lambda \ge 1$, and $p(n) \ge n^{-1/\lambda + \varepsilon}$, together with Theorem~(thm:cover-prob) and the uncoloured versions of Propositions~(prop:lemmaA) and~(prop:lemmaB) (using only standard Lean axioms). The simultaneous rainbow coupling of Theorem~(thm:rainbow-master), the sub-$1$ density and $\Delta = 1$ regimes, and the threshold deductions in Theorems~(thm:bounded-degree)--(thm:structured) are proved in this paper.
+\end{remark*}
+
+\begin{remark*}[Relation to companion paper]
+The $\delta$-free polylogarithmic cover-probability inequality (Theorem~(thm:cover-prob)), the hard-core machinery in Section~(sec:cover-prob) (including Lemma~(lem:outer-tree) and Proposition~(prop:backward)), and the formula for $\lambda_{\max}(k, \Delta)$ in Theorem~(thm:bounded-degree)(1) are shared with the author's companion paper~\cite{Le2026Graphs} on spanning $1$-density universality in random graphs ($k = 2$). All proofs appear here in full for self-containment.
 \end{remark*}
 
 Covering sub-$1$ densities $\frac{1}{k - 1} \le \lambda < 1$ in Theorem~(thm:rainbow-master) is essential for hypergraphs: by Theorem~(thm:bounded-degree)(2) below, every $\Delta$-bounded $k$-graph satisfies $m_1(H) < 1$ whenever $1 \le \Delta \le k - 1$ (already at $(k, \Delta) = (3, 2)$, where the $2$-regular Pasch $3$-graph $P_6$ on $6$ vertices and $4$ edges attains $m_1(P_6) = 4/5 < 1$), and by Theorem~(thm:structured)(3) every incidence-planar $k$-graph for $k \ge 5$ satisfies $m_1(H) < \frac{2}{k - 2} \le \frac{2}{3} < 1$.
@@ -973,7 +977,7 @@ Finally, for any admissible $n \ge 30 k$ ($L \ge 10$) with $\frac{k - 2}{\gcd(k 
 
 ## Verification and Acknowledgments
 
-The language models Gemini 4 Carbon and Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the main result is archived at <https://doi.org/10.5281/zenodo.25365181>. The formalization is independently verified and registered in the Palomar Registry (`PALOMAR-2026-12-19-000298`, <https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1>).
+The language models Gemini 4 Carbon and Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the uncoloured spanning $1$-density universality corollary (Corollary~(cor:uncoloured-master) for $k \ge 3$, $\Delta \ge 2$, $\lambda \ge 1$, and $p(n) \ge n^{-1/\lambda+\varepsilon}$), together with Theorem~(thm:cover-prob) and the uncoloured versions of Propositions~(prop:lemmaA) and~(prop:lemmaB), is archived at <https://doi.org/10.5281/zenodo.25365181>. The formalization is independently verified and registered in the Palomar Registry (`PALOMAR-2026-12-19-000298`, <https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1>).
 
 ## References
 
@@ -1008,6 +1012,11 @@ Random Structures \& Algorithms **53** (2018), no.~4, 604--637.
 - **[KahnKalai2007]** J.~Kahn and G.~Kalai,
 *Thresholds and expectation thresholds*,
 Combin.\ Probab.\ Comput.\ **16** (2007), no.~3, 495--502.
+
+- **[Le2026Graphs]** L.~V.~H.~Le,
+*A $\delta$-Free Cover-Probability Inequality and Spanning $1$-Density Universality in Random Graphs*,
+earlier version titled *A $\delta$-Free Polylogarithmic Cover-Probability Inequality and $1$-Density Universality in Random Graphs and Hypergraphs*,
+Zenodo [doi:10.5281/zenodo.25362255](https://doi.org/10.5281/zenodo.25362255), Hexagon~2612.04122, 2026.
 
 - **[LuSzekely2007]** L.~Lu and L.~A.~Sz\'ekely,
 *Using Lov\'asz Local Lemma in the space of random injections*,

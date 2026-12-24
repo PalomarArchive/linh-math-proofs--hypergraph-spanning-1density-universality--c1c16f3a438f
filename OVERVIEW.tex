@@ -38,18 +38,18 @@ Fix integers $k \ge 3$ and $\Delta \ge 1$, and reals $\lambda > 0$ and $\varepsi
 Pairing the master theorem with explicit extremal lower-bound witnesses pins the spanning and rainbow spanning thresholds across six hypergraph families:
 
 \begin{center}
-\renewcommand{\arraystretch}{1.22}
+\renewcommand{\arraystretch}{1.14}
 \small
-\begin{tabular}{@{} >{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{7.8cm} @{}}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{4.1cm} >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{8.0cm} @{}}
 \toprule
 \textbf{Hypergraph class ($\Delta(H) \le \Delta$)} & \textbf{Sharp threshold $p(n)$} & \textbf{Extremal characterization / upgrade} \\
 \midrule
-All bounded-degree $k$-graphs & $n^{-1/\lambda_{\max}(k, \Delta) + o(1)}$ & $\lambda_{\max}(k, \Delta) \sim \Delta/k$; beats Parczyk--Person $n^{-1/\Delta}$ by $\ge k - 1$ ($\sim k$) \\
+All bounded-degree $k$-graphs & $n^{-1/\lambda_{\max}(k, \Delta) + o(1)}$ & Exponent $\frac{1}{\lambda_{\max}(k,\Delta)} \ge \frac{k-1}{\Delta}$ and $\sim \frac{k}{\Delta}$ as $\Delta\to\infty$ (fixed $k$), improving Parczyk--Person's $\frac{1}{\Delta}$ \\
 $d$-degenerate ($\Delta \ge k d$) & $n^{-1/d + o(1)}$ & Peeling bound $m_1 < d$; block-regular witness at $\Delta = k d$ \\
 $d$-degenerate ($d < \Delta < k d$) & $n^{-1/\lambda_{\mathrm{degen}}(k, \Delta, d) + o(1)}$ & Exact characterization of exceedance above $\Delta/k$ for all $k \ge 4$ \\
 $k$-partite $k$-graphs & $n^{-1/\lambda_{k\text{-}\mathrm{part}}(k, \Delta) + o(1)}$ & Closed form $\max\bigl(\frac{s_0^k}{k s_0 - 1}, \frac{\Delta(s_0 + 1)}{k(s_0 + 1) - 1}\bigr)$, $s_0 = \lfloor \Delta^{1/(k-1)} \rfloor$ \\
-Linear / Berge girth $g \ge g_0$ & $n^{-1/\lambda_{\mathrm{lin}} + o(1)}$ / $n^{-k/\Delta + o(1)}$ & Upper bound $\frac{\Delta}{k} + \frac{1}{k(k - 1)}$ tight if and only if $S(2, k, (k - 1)\Delta + 1)$ exists \\
-Incidence-planar / $2$-spheres & $n^{-(k - 2)/2 + o(1)}$ & Upgrades Parczyk--Person single-sphere bound to rainbow universality \\
+Linear / Berge girth $g \ge g_0$ & $n^{-1/\lambda_{\mathrm{lin}} + o(1)}$ / $n^{-k/\Delta + o(1)}$ & Linear bound tight iff $S(2,k,(k-1)\Delta+1)$ exists; girth upper bound needs $\Delta \ge 2$, $g_0(\varepsilon)\uparrow$ as $\varepsilon\to 0$ \\
+Incidence-planar / $2$-spheres & $n^{-(k - 2)/2 + o(1)}$ & Lower bounds need $\Delta \ge 6$ (incidence-planar) or $\Delta \ge 7$, $\frac{k-2}{\gcd(k-2,2)} \mid (n-2)$ ($2$-spheres) \\
 \bottomrule
 \end{tabular}
 \end{center}
